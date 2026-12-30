@@ -7,7 +7,7 @@ cask "menu-calendar" do
   desc "Menu bar calendar for Outlook with meeting links and availability"
   homepage "https://github.com/greg12579/menu-calendar"
 
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   app "Menu Calendar.app"
 
